@@ -1,0 +1,25 @@
+{application, auth_center,
+ [{description, "An OTP application"},
+    {vsn, "0.1.0"},
+    {registered, []},
+    {mod, {auth_center_app, []}},
+    {applications,
+     [kernel,
+        stdlib
+     ]},
+    {env,[]},
+    {modules, [
+        app_auth_center_handler, 
+        user_auth_center_handler, 
+        tx_key_gen,
+        tx_lfsr,
+        auth_key_gen,
+        auth_lfsr,
+        udp_rx_gateway1,
+        udp_rx_gateway2,
+        udp_tx_gateway
+    ]},
+
+    {licenses, ["Apache-2.0"]},
+    {links, []}
+ ]}.
